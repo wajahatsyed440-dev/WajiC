@@ -1,0 +1,11 @@
+
+{
+  "name": "WajiC - Discord Command Inspector",
+  "short_name": "WajiC",
+  "description": "Discord Command Inspector",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101018",
+  "theme_color": "#101018",
+  "orientation": "portrait"
+}
