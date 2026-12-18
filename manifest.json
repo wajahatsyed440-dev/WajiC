@@ -1,11 +1,20 @@
 
 {
-  "name": "WajiC - Discord Command Inspector",
+  "name": "WajiC",
   "short_name": "WajiC",
-  "description": "Discord Command Inspector",
+  "description": "WajiC - Discord Command Inspector",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#101018",
   "theme_color": "#101018",
-  "orientation": "portrait"
+  "icons": [
+    {
+      "src": "B413D378-823B-4034-9E18-306FAAF9385B.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
